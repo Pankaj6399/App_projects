@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ExpenseTracker</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="hint_title">Expense Title</string>
+    <string name="hint_amount">Amount</string>
+    <string name="save">Save</string>
+</resources>
